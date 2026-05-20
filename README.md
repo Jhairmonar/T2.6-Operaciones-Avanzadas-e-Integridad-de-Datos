@@ -7,7 +7,6 @@ Este repositorio contiene el código y la documentación de la guía práctica s
 * **Facultad:** Facultad de Ingeniería en Sistemas Electrónica e Industrial (FISEI).
 * **Asignatura:** Algoritmos y Lógica de Programación.
 * **Docentes:** Ing. José Rubén Caiza / Villacres Toalombo Josué Alejandro.
-* **Autores:** Guaman Chanahuano Hamilton Alexander, Monar Parco Jhair Alexander, Muyulema Moyolema Mateo Alexander.
 
 ## 🚀 Objetivos del Proyecto
 * Desarrollar la lógica de búsqueda lineal utilizando arreglos paralelos para emparejar nombres y precios de productos.
